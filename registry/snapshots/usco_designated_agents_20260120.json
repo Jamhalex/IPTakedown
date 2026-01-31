@@ -1,0 +1,8 @@
+[
+  {
+    "provider_name": "Example Provider",
+    "agent_email": "agent@example.invalid",
+    "agent_address": "123 Mock St, Example City, EX 00000",
+    "last_verified_at": "2026-01-20"
+  }
+]

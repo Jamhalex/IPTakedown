@@ -1,0 +1,23 @@
+<section class="panel">
+  <div class="section-header">
+    <div>
+      <h2>Aprobaciones</h2>
+      <p class="muted">Cola de items pendientes de decision legal.</p>
+    </div>
+  </div>
+  {{ empty_state_html }}
+  <div class="table-scroll">
+    <div class="table table-5">
+      <div class="table-row table-header">
+        <span>Caso</span>
+        <span>Cliente</span>
+        <span>Solicitado por</span>
+        <span>Antiguedad</span>
+        <span>Estado</span>
+      </div>
+      <div class="table-body">
+        {{ approvals_rows_html }}
+      </div>
+    </div>
+  </div>
+</section>

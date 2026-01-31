@@ -1,0 +1,57 @@
+[
+  {
+    "client_id": "client-001",
+    "name": "Sample Client",
+    "status": "active",
+    "jurisdiction": "US_DMCA",
+    "contact_email": "sample@example.com",
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z",
+    "last_activity": "2026-01-01T00:00:00Z",
+    "hunt_completed": true
+  },
+  {
+    "id": "acdb1b70-b849-4a6e-8425-e5adb5765db2",
+    "client_id": "acdb1b70-b849-4a6e-8425-e5adb5765db2",
+    "name": "Bad Bunny (Benito A. Mart\u00ednez Ocasio)",
+    "type": "individuo",
+    "contact_info": {
+      "email": "jamhalex@gmail.com"
+    },
+    "contact_email": "jamhalex@gmail.com",
+    "client_type": "individuo",
+    "jurisdiction": "US_DMCA",
+    "notes": "",
+    "status": "archived",
+    "applicable_law": "US_DMCA",
+    "hunt_completed": true,
+    "standing_verified": false,
+    "standing_note": "",
+    "standing_verified_at": "",
+    "created_at": "2026-01-31T06:42:15Z",
+    "updated_at": "2026-01-31T08:42:43Z",
+    "last_activity": "2026-01-31T08:42:43Z"
+  },
+  {
+    "id": "bb375182-009d-47d8-a981-bb743be31f53",
+    "client_id": "bb375182-009d-47d8-a981-bb743be31f53",
+    "name": "Bad Bunny (Benito A. Mart\u00ednez Ocasio)",
+    "type": "individuo",
+    "contact_info": {
+      "email": "jamhalex@gmail.com"
+    },
+    "contact_email": "jamhalex@gmail.com",
+    "client_type": "individuo",
+    "jurisdiction": "US_DMCA",
+    "notes": "musixa",
+    "status": "active",
+    "applicable_law": "US_DMCA",
+    "hunt_completed": true,
+    "standing_verified": true,
+    "standing_note": "",
+    "standing_verified_at": "2026-01-31T08:50:26Z",
+    "created_at": "2026-01-31T08:43:16Z",
+    "updated_at": "2026-01-31T08:50:26Z",
+    "last_activity": "2026-01-31T08:43:16Z"
+  }
+]

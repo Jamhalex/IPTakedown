@@ -1,0 +1,26 @@
+{
+  "provider_id": "youtube",
+  "legal_name": "YouTube, LLC",
+  "submission_methods": ["web_form"],
+  "domain_patterns": ["youtube.com", "youtu.be"],
+  "constraints": {
+    "deadline_policy": {
+      "deadline_mode": "calendar_days",
+      "min_days": 10,
+      "max_days": 14,
+      "timezone": "UTC"
+    },
+    "requires_account": true,
+    "max_text_length": 4000,
+    "max_urls_per_notice": 10,
+    "forbids_attachments": true,
+    "notes": "Placeholder constraints for YouTube.",
+    "rate_limit": {
+      "max_per_day": 60,
+      "max_per_hour": 10
+    }
+  },
+  "contact_email": "abuse@youtube.com",
+  "record_version": "v1",
+  "status": "active"
+}

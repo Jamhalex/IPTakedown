@@ -1,0 +1,23 @@
+<section class="panel">
+  <div class="section-header">
+    <div>
+      <h2>Alertas</h2>
+      <p class="muted">Deadlines vencidos y proximos por caso.</p>
+    </div>
+  </div>
+  {{ empty_state_html }}
+  <div class="table-scroll">
+    <div class="table table-5">
+      <div class="table-row table-header">
+        <span>Caso</span>
+        <span>Cliente</span>
+        <span>Tipo</span>
+        <span>Fecha</span>
+        <span>Estado</span>
+      </div>
+      <div class="table-body">
+        {{ alerts_rows_html }}
+      </div>
+    </div>
+  </div>
+</section>

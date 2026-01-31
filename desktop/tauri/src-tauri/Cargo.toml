@@ -1,0 +1,18 @@
+[package]
+name = "sergio_mode"
+version = "0.1.0"
+description = "Sergio Mode desktop shell"
+authors = ["SJ Law Firm"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "1.5", features = [] }
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "1.5", features = ["api-all"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

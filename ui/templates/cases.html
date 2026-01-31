@@ -1,0 +1,38 @@
+<section class="panel">
+  <form class="filter-bar" method="get" action="/cases">
+    <div class="field">
+      <label for="client_filter">Cliente</label>
+      <select id="client_filter" name="client">
+        {{ client_options_html }}
+      </select>
+    </div>
+    <div class="field">
+      <label for="status_filter">Estado</label>
+      <select id="status_filter" name="status">
+        {{ status_options_html }}
+      </select>
+    </div>
+    <div class="field action-field">
+      <button class="btn btn-primary" type="submit">Filtrar</button>
+    </div>
+  </form>
+</section>
+
+<section class="panel">
+  {{ empty_state_html }}
+  <div class="table-scroll">
+    <div class="table table-6">
+      <div class="table-row table-header">
+        <span>Caso</span>
+        <span>Cliente</span>
+        <span>Estado</span>
+        <span>Proximo plazo</span>
+        <span>Ultima actividad</span>
+        <span>Accion</span>
+      </div>
+      <div class="table-body">
+        {{ cases_rows_html }}
+      </div>
+    </div>
+  </div>
+</section>

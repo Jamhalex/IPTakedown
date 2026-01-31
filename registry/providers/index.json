@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-01-20T00:00:00Z",
+  "providers": [
+    {
+      "provider_id": "google",
+      "legal_name": "Google LLC",
+      "domain_suffixes": ["google.com", "googleusercontent.com"],
+      "submission_methods": ["web_form", "email"],
+      "constraints": {
+        "deadline_policy": {
+          "deadline_mode": "calendar_days",
+          "min_days": 10,
+          "max_days": 14,
+          "timezone": "UTC"
+        },
+        "requires_account": true,
+        "max_text_length": 8000,
+        "max_urls_per_notice": 100,
+        "forbids_attachments": false,
+        "notes": "Placeholder constraints for Google.",
+        "rate_limit": {
+          "max_per_day": 100,
+          "max_per_hour": 20
+        }
+      },
+      "contact_email": "abuse@google.com",
+      "status": "active"
+    },
+    {
+      "provider_id": "meta",
+      "legal_name": "Meta Platforms, Inc.",
+      "domain_suffixes": ["facebook.com", "instagram.com"],
+      "submission_methods": ["web_form"],
+      "constraints": {
+        "deadline_policy": {
+          "deadline_mode": "business_days",
+          "min_days": 10,
+          "max_days": 14,
+          "timezone": "UTC"
+        },
+        "requires_account": true,
+        "max_text_length": 4000,
+        "max_urls_per_notice": 20,
+        "forbids_attachments": true,
+        "notes": "Placeholder constraints for Meta.",
+        "rate_limit": {
+          "max_per_day": 80,
+          "max_per_hour": 15
+        }
+      },
+      "contact_email": "abuse@example.com",
+      "status": "active"
+    },
+    {
+      "provider_id": "youtube",
+      "legal_name": "YouTube, LLC",
+      "domain_suffixes": ["youtube.com", "youtu.be"],
+      "submission_methods": ["web_form"],
+      "constraints": {
+        "deadline_policy": {
+          "deadline_mode": "calendar_days",
+          "min_days": 10,
+          "max_days": 14,
+          "timezone": "UTC"
+        },
+        "requires_account": true,
+        "max_text_length": 4000,
+        "max_urls_per_notice": 10,
+        "forbids_attachments": true,
+        "notes": "Placeholder constraints for YouTube.",
+        "rate_limit": {
+          "max_per_day": 60,
+          "max_per_hour": 10
+        }
+      },
+      "contact_email": "abuse@youtube.com",
+      "status": "active"
+    }
+  ]
+}

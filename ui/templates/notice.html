@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lawyer Interface · Notice {{ notice_id }}</title>
+  <style>
+    :root {
+      --ink: #1d2a2e;
+      --ink-soft: #4d5b60;
+      --accent: #1f6f78;
+      --accent-strong: #0f525a;
+      --paper: #f7f4ef;
+      --paper-2: #eef4f4;
+      --warn: #b94a1f;
+      --fail: #9b1b30;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Bitter", "Georgia", serif;
+      color: var(--ink);
+      background: linear-gradient(140deg, var(--paper), var(--paper-2));
+      min-height: 100vh;
+    }
+    header {
+      padding: 24px clamp(16px, 4vw, 48px);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .brand {
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .nav a {
+      text-decoration: none;
+      color: var(--ink);
+      border-bottom: 2px solid transparent;
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+    }
+    .nav a:hover { border-bottom-color: var(--accent); }
+    main {
+      padding: 0 clamp(16px, 4vw, 48px) 48px;
+      display: grid;
+      gap: 20px;
+    }
+    .panel {
+      padding: 20px;
+      background: #ffffffcf;
+      border-radius: 16px;
+      border: 1px solid #e0e3df;
+    }
+    .banner {
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: #fde9d8;
+      color: var(--warn);
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .success {
+      background: #e0f1ef;
+      color: var(--accent-strong);
+    }
+    .error {
+      background: #f8d7d9;
+      color: var(--fail);
+    }
+    .kv-row {
+      display: grid;
+      grid-template-columns: minmax(140px, 220px) 1fr;
+      gap: 12px;
+      padding: 6px 0;
+      border-bottom: 1px solid #ecefed;
+    }
+    .kv-label {
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-soft);
+    }
+    .kv-value { word-break: break-word; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border-bottom: 1px solid #e1e4e1;
+      padding: 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-soft);
+    }
+    form {
+      display: grid;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    input, textarea, button {
+      font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid #ccd4d0;
+      font-size: 0.95rem;
+    }
+    button {
+      background: var(--accent);
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover { background: var(--accent-strong); }
+    .muted { color: var(--ink-soft); }
+    pre {
+      background: #1b2a2e;
+      color: #e7f1f0;
+      padding: 16px;
+      border-radius: 12px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+    }
+    .callout {
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Lawyer Interface · Notice</div>
+    {{ nav_html }}
+  </header>
+  <main>
+    <section class="panel">
+      <h1>Notice {{ notice_id }}</h1>
+      <p class="muted">State: {{ notice_state }}</p>
+      <div class="callout">Manual transmission required. The process pauses at Prepare Takedown Notice for manual submission.</div>
+    </section>
+
+    {{ message_section_html }}
+
+    <section class="panel">
+      <h2>Notice Summary</h2>
+      {{ notice_summary_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Evidence Package</h2>
+      {{ evidence_summary_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Linked Discovery & Matches</h2>
+      {{ linked_summary_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Open Send Intent</h2>
+      {{ open_intent_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Manual Checklist</h2>
+      {{ checklist_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Review Packet (Read-Only)</h2>
+      <form method="post" action="/notice/{{ notice_id }}/review-packet">
+        <button type="submit">Generate Review Packet</button>
+      </form>
+      {{ review_packet_html }}
+    </section>
+
+    {{ press_send_section_html }}
+    {{ confirm_send_section_html }}
+
+    <section class="panel">
+      <h2>Prepare Takedown Notice Result</h2>
+      {{ press_result_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Confirmation Result</h2>
+      <div class="banner">FINAL CONFIRMATION</div>
+      {{ confirm_result_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Send Timeline</h2>
+      {{ timeline_table_html }}
+    </section>
+
+    <section class="panel">
+      <h2>Audit Trail</h2>
+      {{ audit_table_html }}
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPTakedown · {{ page_title }}</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">IPTakedown</div>
+      <div class="brand-subtitle">Sistema de decisiones legales DMCA (audit-first)</div>
+    </div>
+    <nav class="nav">{{ nav_html }}</nav>
+    {{ user_html }}
+  </header>
+  <div class="breadcrumbs">{{ breadcrumbs_html }}</div>
+  <main class="page">
+    <section class="page-header">
+      <div>
+        <h1>{{ page_title }}</h1>
+        <p>{{ page_subtitle }}</p>
+      </div>
+    </section>
+    {{ content_html }}
+  </main>
+  <footer class="footer">
+    Manual transmission only. Attorney approval required before any notice is sent.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-01-20T00:00:00Z",
+  "adapters": [
+    {
+      "adapter_id": "generic_email_v1",
+      "provider_id": null,
+      "method": "email",
+      "version": "1.0.0",
+      "deprecated": false,
+      "entrypoint": "adapters.email.generic_email_v1:GenericEmailAdapter"
+    },
+    {
+      "adapter_id": "generic_web_form_v1",
+      "provider_id": null,
+      "method": "web_form",
+      "version": "1.0.0",
+      "deprecated": false,
+      "entrypoint": "adapters.web_form.generic_web_form_v1:GenericWebFormAdapter"
+    }
+  ]
+}

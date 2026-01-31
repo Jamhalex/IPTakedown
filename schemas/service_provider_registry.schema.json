@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Service Provider Registry Entry",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "provider_id": {"type": "string"},
+    "legal_name": {"type": "string"},
+    "submission_methods": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 1
+    },
+    "domain_patterns": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 1
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "record_version": {"type": "string"},
+    "status": {"type": "string", "enum": ["active", "inactive", "deprecated"]}
+  },
+  "required": [
+    "provider_id",
+    "legal_name",
+    "submission_methods",
+    "constraints",
+    "record_version",
+    "status"
+  ]
+}

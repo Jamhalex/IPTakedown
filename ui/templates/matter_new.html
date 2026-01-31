@@ -1,0 +1,25 @@
+<section class="panel">
+  {{ flash_html }}
+  {{ client_notice_html }}
+  <form class="panel-form" method="post" action="/matters/new">
+    {{ client_picker_html }}
+    <div class="field">
+      <label for="title">Titulo</label>
+      <input id="title" name="title" type="text" placeholder="Descripcion breve del matter" value="{{ title_value }}" required>
+    </div>
+    <div class="field">
+      <label for="status">Estado</label>
+      <select id="status" name="status">
+        {{ status_options_html }}
+      </select>
+    </div>
+    <div class="field">
+      <label for="notes">Notas</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="Notas internas (opcional)">{{ notes_value }}</textarea>
+    </div>
+    <div class="action-row">
+      <button class="btn btn-primary" type="submit">Crear matter</button>
+      <a class="btn btn-ghost" href="{{ cancel_href }}">Cancelar</a>
+    </div>
+  </form>
+</section>

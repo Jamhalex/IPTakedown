@@ -1,0 +1,27 @@
+<section class="panel">
+  {{ flash_html }}
+  {{ required_notice_html }}
+  <form class="panel-form" method="post" action="/clients/new">
+    <label for="name">Nombre del cliente</label>
+    <input id="name" name="name" type="text" value="{{ name_value }}" required>
+
+    <label for="client_type">Tipo de cliente</label>
+    <select id="client_type" name="client_type">
+      <option value="firma" {{ client_type_selected_firma }}>Firma</option>
+      <option value="empresa" {{ client_type_selected_empresa }}>Empresa</option>
+      <option value="individuo" {{ client_type_selected_individuo }}>Individuo</option>
+    </select>
+
+    <label for="jurisdiction">Jurisdiccion</label>
+    <input id="jurisdiction" name="jurisdiction" type="text" value="{{ jurisdiction_value }}">
+
+    <label for="contact_email">Email de contacto</label>
+    <input id="contact_email" name="contact_email" type="email" value="{{ contact_email_value }}">
+
+    <label for="notes">Notas</label>
+    <textarea id="notes" name="notes" rows="4" placeholder="Notas internas o contexto legal.">{{ notes_value }}</textarea>
+
+    <div></div>
+    <button class="btn btn-primary" type="submit">Registrar cliente</button>
+  </form>
+</section>

@@ -1,0 +1,13 @@
+[
+  {
+    "authority_id": "authority-001",
+    "client_id": "client-001",
+    "scope": {
+      "action_types": ["takedown"],
+      "work_ids": ["work-001"]
+    },
+    "signed_at": "2026-01-01T00:00:00Z",
+    "expires_at": "2099-01-01T00:00:00Z",
+    "document_ref": "doc-001"
+  }
+]

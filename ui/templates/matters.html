@@ -1,0 +1,27 @@
+<section class="panel">
+  <form class="filter-bar" method="get" action="/matters">
+    {{ client_filter_input_html }}
+    <div class="field">
+      <label for="status_filter">Estado</label>
+      <select id="status_filter" name="status">
+        {{ status_options_html }}
+      </select>
+    </div>
+    <div class="field">
+      <label for="matter_query">Buscar</label>
+      <input id="matter_query" name="q" type="search" placeholder="Titulo, cliente o ID" value="{{ query_value }}">
+    </div>
+    <div class="field action-field">
+      <button class="btn btn-primary" type="submit">Filtrar</button>
+    </div>
+    <div class="field action-field">
+      <a class="btn btn-ghost" href="{{ new_matter_href }}">+ New matter</a>
+    </div>
+  </form>
+</section>
+
+{{ page_hint_html }}
+
+<section class="panel">
+  {{ list_table_html }}
+</section>

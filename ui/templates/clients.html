@@ -1,0 +1,35 @@
+<section class="panel">
+  <div class="section-header">
+    <div>
+      <h2>Clientes</h2>
+      <p class="muted">Inventario client-centric con foco en jurisdiccion DMCA.</p>
+    </div>
+    <div class="card-actions">
+      {{ new_client_button_html }}
+      {{ archived_toggle_html }}
+    </div>
+  </div>
+  <form class="search-bar" method="get" action="/clients">
+    <input type="text" name="q" value="{{ query }}" placeholder="Buscar cliente o ID">
+    {{ show_archived_input_html }}
+    <button class="btn btn-primary" type="submit">Buscar</button>
+  </form>
+</section>
+
+<section class="panel">
+  {{ empty_state_html }}
+  <div class="table-scroll">
+    <div class="table table-5">
+      <div class="table-row table-header">
+        <span>Cliente</span>
+        <span>Tipo</span>
+        <span>Estado</span>
+        <span>Creado</span>
+        <span>Ultima actividad</span>
+      </div>
+      <div class="table-body">
+        {{ clients_rows_html }}
+      </div>
+    </div>
+  </div>
+</section>

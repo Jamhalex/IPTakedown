@@ -1,0 +1,45 @@
+<section class="panel">
+  {{ flash_html }}
+  <div class="section-header">
+    <h3>Capture Evidence</h3>
+    <p class="muted">Manual transmission only. Evidence is immutable once locked.</p>
+  </div>
+  <form class="panel-form" method="post" action="/clients/{{ client_id }}/hunt/finding/{{ finding_id }}/evidence/new" enctype="multipart/form-data">
+    <input type="hidden" name="return_path" value="{{ return_path }}">
+    <input type="hidden" name="matter_id" value="{{ matter_id }}">
+    <input type="hidden" name="case_id" value="{{ case_id }}">
+
+    <label for="finding_url">Finding URL (read-only)</label>
+    <input id="finding_url" type="text" value="{{ finding_url }}" readonly>
+
+    <label for="capture_type">Capture type</label>
+    <select id="capture_type" name="capture_type" required>
+      <option value="">Select type</option>
+      {{ capture_type_options_html }}
+    </select>
+
+    <div class="callout">
+      Provide ONE of the following: upload file, hash+size+mime, or archive URL.
+    </div>
+
+    <label for="evidence_file">Upload file (preferred)</label>
+    <input id="evidence_file" name="evidence_file" type="file">
+
+    <label for="sha256">SHA256 hash (external capture)</label>
+    <input id="sha256" name="sha256" type="text" placeholder="hex digest">
+
+    <label for="size_bytes">Size (bytes)</label>
+    <input id="size_bytes" name="size_bytes" type="number" min="0" step="1" placeholder="12345">
+
+    <label for="mime_type">MIME type</label>
+    <input id="mime_type" name="mime_type" type="text" placeholder="image/png">
+
+    <label for="archive_url">Archive URL (Perma/Wayback)</label>
+    <input id="archive_url" name="archive_url" type="url" placeholder="https://...">
+
+    <label for="capture_note">Capture note (who/what/how)</label>
+    <textarea id="capture_note" name="capture_note" rows="4" required></textarea>
+
+    <button class="btn btn-primary" type="submit">Save evidence</button>
+  </form>
+</section>

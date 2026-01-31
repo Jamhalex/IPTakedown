@@ -1,0 +1,81 @@
+<section class="panel">
+  {{ flash_html }}
+  {{ required_notice_html }}
+  <form class="panel-form" method="post" action="/clients/{{ client_id }}/hunt/run">
+    <h3>Online Infringement Search for {{ client_name }}</h3>
+    <div class="badge-row">
+      {{ search_provider_badge_html }}
+    </div>
+    {{ provider_warning_html }}
+    <p class="muted">Searches the web for potential unauthorized uses before finalizing this client.</p>
+
+    <label for="mode">Mode</label>
+    <select id="mode" name="mode" data-hunt-mode-select>
+      <option value="default" {{ default_mode_selected }}>Default Search Plan</option>
+      <option value="manual" {{ manual_mode_selected }}>Manual Hunt</option>
+    </select>
+
+    <label for="prompt">Prompt</label>
+    <textarea id="prompt" name="prompt" rows="4" placeholder="Describe the work, targets, or context.">{{ prompt_value }}</textarea>
+
+    <label for="targets">Optional targets</label>
+    <input id="targets" name="targets" type="text" placeholder="URLs, domains, or sources" value="{{ targets_value }}">
+
+    <div></div>
+    <button class="btn btn-warn" type="submit">Save Hunt</button>
+  </form>
+</section>
+
+{{ hunt_status_html }}
+
+<section class="panel {{ default_mode_hidden }}" data-hunt-mode="default">
+  <h3>Suggested Queries</h3>
+  <p class="muted">Copy into manual search tools. No automated web calls are performed.</p>
+  {{ suggested_query_disclaimer_html }}
+  {{ playbooks_line_html }}
+  {{ reverse_image_callout_html }}
+  {{ suggested_queries_html }}
+</section>
+
+{{ provider_results_html }}
+{{ hunt_report_html }}
+{{ hunt_candidates_html }}
+{{ hunt_tasks_html }}
+
+<section class="panel {{ default_mode_hidden }}" data-hunt-mode="default">
+  <form class="panel-form" method="post" action="/clients/{{ client_id }}/hunt/finding/add">
+    <h3>Findings (paste URLs)</h3>
+    <input type="hidden" name="hunt_id" value="{{ hunt_id }}">
+
+    <label for="finding_url">URL</label>
+    <input id="finding_url" name="url" type="url" placeholder="https://example.com">
+
+    <label for="finding_note">Note</label>
+    <textarea id="finding_note" name="note" rows="3" placeholder="Why this matters"></textarea>
+
+    <div></div>
+    <button class="btn btn-secondary" type="submit">Add Finding</button>
+  </form>
+
+  <div class="panel-form">
+    <h4>Recorded Findings</h4>
+    {{ findings_html }}
+  </div>
+</section>
+
+<section class="panel {{ default_mode_hidden }}" data-hunt-mode="default">
+  <form class="panel-form" method="post" action="/clients/{{ client_id }}/hunt/complete">
+    <h3>Complete Hunt</h3>
+    <p class="muted">Confirm the hunt is done before activating the client.</p>
+    <input type="hidden" name="hunt_id" value="{{ hunt_id }}">
+    <input type="hidden" name="completed_by" value="Sergio">
+
+    <label for="activation_reason">Activation reason (optional)</label>
+    <textarea id="activation_reason" name="activation_reason" rows="2" placeholder="Optional notes for the activation record."></textarea>
+
+    <div></div>
+    <button class="btn btn-primary" type="submit" data-confirm="Mark hunt completed and activate the client?">
+      {{ approve_icon_html }}Mark Hunt Complete
+    </button>
+  </form>
+</section>

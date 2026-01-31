@@ -1,0 +1,31 @@
+[
+  {
+    "work_id": "work-001",
+    "client_id": "client-001",
+    "title": "Sample Work",
+    "type": "video",
+    "identifiers": [
+      "work-identifier-001"
+    ]
+  },
+  {
+    "work_id": "work-cabd9236",
+    "client_id": "acdb1b70-b849-4a6e-8425-e5adb5765db2",
+    "title": "Un Verano Sin Ti",
+    "type": "music",
+    "identifiers": [
+      "Un Verano Sin Ti",
+      "Bad Bunny Un Verano Sin Ti"
+    ]
+  },
+  {
+    "work_id": "bb-album-uvst-2022",
+    "client_id": "bb375182-009d-47d8-a981-bb743be31f53",
+    "title": "Un Verano Sin Ti",
+    "type": "music",
+    "identifiers": [
+      "Un Verano Sin Ti",
+      "Bad Bunny Un Verano Sin Ti"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "provider_id": "meta",
+  "legal_name": "Meta Platforms, Inc.",
+  "submission_methods": ["web_form"],
+  "domain_patterns": ["facebook.com", "instagram.com"],
+  "constraints": {
+    "deadline_policy": {
+      "deadline_mode": "business_days",
+      "min_days": 10,
+      "max_days": 14,
+      "timezone": "UTC"
+    },
+    "requires_account": true,
+    "max_text_length": 4000,
+    "max_urls_per_notice": 20,
+    "forbids_attachments": true,
+    "notes": "Placeholder constraints for Meta.",
+    "rate_limit": {
+      "max_per_day": 80,
+      "max_per_hour": 15
+    }
+  },
+  "contact_email": "abuse@example.com",
+  "record_version": "v1",
+  "status": "active"
+}

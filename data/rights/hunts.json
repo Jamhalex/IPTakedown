@@ -1,0 +1,491 @@
+[
+  {
+    "hunt_id": "f6f35230-70f4-4435-877f-1d2969d59d04",
+    "client_id": "client-001",
+    "mode": "default",
+    "prompt": "",
+    "targets": [],
+    "suggested_queries": [
+      "\"Sample Work\" \"Sample Client\"",
+      "\"Sample Client\" infringement",
+      "\"Sample Client\" unauthorized use",
+      "\"Sample Client\" copyright",
+      "\"Sample Work\" download",
+      "\"Sample Work\" \"Sample Client\" piracy",
+      "\"Sample Work\" streaming",
+      "\"Sample Work\" free watch",
+      "\"Sample Work\" filetype:mp4"
+    ],
+    "suggested_query_meta": [
+      {
+        "query": "\"Sample Work\" \"Sample Client\"",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Sample Client\" infringement",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Sample Client\" unauthorized use",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Sample Client\" copyright",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Sample Work\" download",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Sample Work\" \"Sample Client\" piracy",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Sample Work\" streaming",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "video_v1",
+        "playbook_version": "v1",
+        "work_id": "work-001"
+      },
+      {
+        "query": "\"Sample Work\" free watch",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "video_v1",
+        "playbook_version": "v1",
+        "work_id": "work-001"
+      },
+      {
+        "query": "\"Sample Work\" filetype:mp4",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "video_v1",
+        "playbook_version": "v1",
+        "work_id": "work-001"
+      }
+    ],
+    "suggested_query_playbooks": [
+      "video_v1"
+    ],
+    "suggested_query_hints": [],
+    "findings": [],
+    "created_at": "2026-01-31T06:43:35Z",
+    "updated_at": "2026-01-31T06:43:58Z",
+    "completed_at": "2026-01-31T06:43:58Z",
+    "completed_by": "Sergio"
+  },
+  {
+    "hunt_id": "073dbaa9-f3f4-4afd-b493-a9ec511bd92d",
+    "client_id": "acdb1b70-b849-4a6e-8425-e5adb5765db2",
+    "mode": "default",
+    "prompt": "\"Bad Bunny\" \"download\" \r\nOR \"mp3\" OR \"full album\"",
+    "targets": [
+      "google.com youtube.com instagram.com tiktok.com facebook.com"
+    ],
+    "suggested_queries": [
+      "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+      "\"Un Verano Sin Ti\" download",
+      "site:google.com youtube.com instagram.com tiktok.com facebook.com \"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+      "\"Un Verano Sin Ti\" mp3",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+      "\"Un Verano Sin Ti\" free download",
+      "\"Un Verano Sin Ti\" lyrics download",
+      "\"Un Verano Sin Ti\" filetype:mp3"
+    ],
+    "suggested_query_meta": [
+      {
+        "query": "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" download",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "site:google.com youtube.com instagram.com tiktok.com facebook.com \"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "work-cabd9236"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "work-cabd9236"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" free download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "work-cabd9236"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" lyrics download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "work-cabd9236"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" filetype:mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "work-cabd9236"
+      }
+    ],
+    "suggested_query_playbooks": [
+      "music_v1"
+    ],
+    "suggested_query_hints": [],
+    "findings": [],
+    "created_at": "2026-01-31T08:24:33Z",
+    "updated_at": "2026-01-31T08:41:55Z"
+  },
+  {
+    "hunt_id": "93feba24-7ff3-4725-ad28-ab2901c89b2a",
+    "client_id": "bb375182-009d-47d8-a981-bb743be31f53",
+    "mode": "default",
+    "prompt": "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"\r\n\"Un Verano Sin Ti\" download",
+    "targets": [],
+    "suggested_queries": [
+      "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+      "\"Un Verano Sin Ti\" download",
+      "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" piracy",
+      "\"Un Verano Sin Ti\" mp3",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+      "\"Un Verano Sin Ti\" free download",
+      "\"Un Verano Sin Ti\" lyrics download",
+      "\"Un Verano Sin Ti\" filetype:mp3"
+    ],
+    "suggested_query_meta": [
+      {
+        "query": "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" download",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" piracy",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" free download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" lyrics download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" filetype:mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      }
+    ],
+    "suggested_query_playbooks": [
+      "music_v1"
+    ],
+    "suggested_query_hints": [],
+    "findings": [],
+    "created_at": "2026-01-31T08:49:21Z",
+    "updated_at": "2026-01-31T09:27:44Z",
+    "completed_at": "2026-01-31T09:27:44Z",
+    "completed_by": "Sergio"
+  },
+  {
+    "hunt_id": "6206803b-04ad-49ca-80d4-8a29d38e94af",
+    "client_id": "bb375182-009d-47d8-a981-bb743be31f53",
+    "mode": "default",
+    "prompt": "\"Un Verano Sin Ti\" free download",
+    "targets": [
+      "google.com youtube.com instagram.com tiktok.com facebook.com"
+    ],
+    "suggested_queries": [
+      "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+      "\"Un Verano Sin Ti\" download",
+      "site:google.com youtube.com instagram.com tiktok.com facebook.com \"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+      "\"Un Verano Sin Ti\" mp3",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+      "\"Un Verano Sin Ti\" free download",
+      "\"Un Verano Sin Ti\" lyrics download",
+      "\"Un Verano Sin Ti\" filetype:mp3"
+    ],
+    "suggested_query_meta": [
+      {
+        "query": "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" download",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "site:google.com youtube.com instagram.com tiktok.com facebook.com \"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" free download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" lyrics download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" filetype:mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      }
+    ],
+    "suggested_query_playbooks": [
+      "music_v1"
+    ],
+    "suggested_query_hints": [],
+    "findings": [],
+    "created_at": "2026-01-31T09:28:27Z",
+    "updated_at": "2026-01-31T09:30:12Z",
+    "completed_at": "2026-01-31T09:30:12Z",
+    "completed_by": "Sergio"
+  },
+  {
+    "hunt_id": "ccf89be5-5882-4419-b879-b4e4c6861a8d",
+    "client_id": "bb375182-009d-47d8-a981-bb743be31f53",
+    "mode": "default",
+    "prompt": "",
+    "targets": [],
+    "suggested_queries": [
+      "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+      "\"Un Verano Sin Ti\" download",
+      "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" piracy",
+      "\"Un Verano Sin Ti\" mp3",
+      "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+      "\"Un Verano Sin Ti\" free download",
+      "\"Un Verano Sin Ti\" lyrics download",
+      "\"Un Verano Sin Ti\" filetype:mp3"
+    ],
+    "suggested_query_meta": [
+      {
+        "query": "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\"",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" infringement",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" unauthorized use",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" copyright",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" download",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" \"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" piracy",
+        "source": "baseline",
+        "generated_by": "baseline"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Bad Bunny (Benito A. Mart\u00ednez Ocasio)\" \"Un Verano Sin Ti\" mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" free download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" lyrics download",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      },
+      {
+        "query": "\"Un Verano Sin Ti\" filetype:mp3",
+        "source": "playbook",
+        "generated_by": "playbook",
+        "playbook_id": "music_v1",
+        "playbook_version": "v1",
+        "work_id": "bb-album-uvst-2022"
+      }
+    ],
+    "suggested_query_playbooks": [
+      "music_v1"
+    ],
+    "suggested_query_hints": [],
+    "findings": [],
+    "created_at": "2026-01-31T09:33:01Z",
+    "updated_at": "2026-01-31T09:33:19Z",
+    "completed_at": "2026-01-31T09:33:19Z",
+    "completed_by": "Sergio"
+  }
+]

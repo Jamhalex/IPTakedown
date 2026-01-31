@@ -1,0 +1,84 @@
+<section class="panel">
+  {{ flash_html }}
+  <div class="detail-header">
+    <div>
+      <div class="eyebrow">Caso</div>
+      <h2>{{ case_title }}</h2>
+      <div class="muted">Caso ID {{ case_id }} · Cliente {{ client_name }}</div>
+    </div>
+    <div class="badge-row">
+      {{ case_status_badge_html }}
+    </div>
+  </div>
+  {{ approval_banner_html }}
+  <div class="action-row">
+    {{ prepare_notice_button_html }}
+    {{ request_approval_button_html }}
+    {{ counter_notice_button_html }}
+    {{ export_button_html }}
+    {{ export_download_html }}
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Decision Gates</h3>
+    <p class="muted">Read-only status checks for §512 compliance. No actions are triggered.</p>
+  </div>
+  {{ decision_gates_html }}
+</section>
+
+{{ readiness_panel_html }}
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Estado del flujo</h3>
+    <p class="muted">Draft no equivale a Sent. Cada paso requiere evidencia y aprobacion.</p>
+  </div>
+  <div class="flow-grid">
+    {{ flow_steps_html }}
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Findings</h3>
+    <p class="muted">Manual transmission only.</p>
+  </div>
+  {{ findings_html }}
+</section>
+
+<section class="panel" id="evidence">
+  <h3>Evidencia</h3>
+  <p class="muted">Evidence is immutable once locked.</p>
+  {{ evidence_empty_html }}
+  <div class="table-scroll">
+    <div class="table table-5">
+      <div class="table-row table-header">
+        <span>Tipo</span>
+        <span>Fuente</span>
+        <span>Capturado</span>
+        <span>Estado</span>
+        <span>Accion</span>
+      </div>
+      <div class="table-body">
+        {{ evidence_rows_html }}
+      </div>
+    </div>
+  </div>
+  {{ evidence_form_html }}
+</section>
+
+<section class="panel" id="decisions">
+  <h3>Decisiones</h3>
+  <div class="kv-grid">
+    {{ decision_cards_html }}
+  </div>
+</section>
+
+<section class="panel" id="timeline">
+  <h3>Acciones</h3>
+  <div class="timeline">
+    {{ timeline_html }}
+  </div>
+</section>

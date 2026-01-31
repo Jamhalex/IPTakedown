@@ -1,0 +1,144 @@
+<section class="panel">
+  {{ flash_html }}
+  {{ archived_banner_html }}
+  <div class="detail-header">
+    <div>
+      <div class="eyebrow">Cliente</div>
+      <h2>{{ client_name }}</h2>
+      <div class="badge-row">
+        {{ status_badge_html }}
+        {{ type_badge_html }}
+        {{ jurisdiction_badge_html }}
+      </div>
+      <div class="muted">Cliente ID: {{ client_id }}</div>
+      <div class="muted">Contacto: {{ contact_email }}</div>
+    </div>
+    <div class="action-row">
+      {{ new_case_button_html }}
+      {{ restore_form_html }}
+      <a class="btn btn-ghost" href="{{ web_hunter_url }}">Busqueda en linea</a>
+    </div>
+  </div>
+  {{ registration_note_html }}
+  <div class="stat-grid compact-stats">
+    {{ client_stats_cards_html }}
+  </div>
+</section>
+
+{{ standing_panel_html }}
+{{ search_activity_html }}
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Actividad</h3>
+  </div>
+  <div class="panel-grid">
+    <div class="mini-panel">
+      <h3>Plazos pendientes</h3>
+      <div class="list-stack">
+        {{ deadlines_html }}
+      </div>
+    </div>
+    <div class="mini-panel">
+      <h3>Alertas recientes</h3>
+      <div class="list-stack">
+        {{ alerts_html }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Matters</h3>
+    <a class="btn btn-primary" href="{{ new_matter_href }}">+ New matter</a>
+  </div>
+  {{ matters_table_html }}
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Casos</h3>
+  </div>
+  <div class="list-stack">
+    {{ cases_html }}
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Obras registradas</h3>
+  </div>
+  <div class="table-scroll">
+    <div class="table table-3">
+      <div class="table-row table-header">
+        <span>Obra</span>
+        <span>Tipo</span>
+        <span>Identificadores</span>
+      </div>
+      <div class="table-body">
+        {{ works_rows_html }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <h3>Agregar obra</h3>
+  <form class="panel-form" method="post" action="{{ add_work_action }}">
+    <input type="hidden" name="client_id" value="{{ client_id }}">
+
+    <label for="work_title">Titulo</label>
+    <input id="work_title" name="title" type="text" placeholder="Titulo de la obra">
+
+    <label for="work_type">Tipo</label>
+    <input id="work_type" name="type" type="text" placeholder="video, imagen, etc.">
+
+    <label for="work_id">Work ID (opcional)</label>
+    <input id="work_id" name="work_id" type="text" placeholder="work-123">
+
+    <label for="identifiers">Identificadores</label>
+    <textarea id="identifiers" name="identifiers" rows="3" placeholder="Separados por coma o linea"></textarea>
+
+    <div></div>
+    <button class="btn btn-primary" type="submit">Agregar obra</button>
+  </form>
+</section>
+
+<section class="panel danger-panel">
+  <div class="danger-header">
+    <div class="danger-mark">
+      <span class="danger-dot"></span>
+      <div>
+        <h3>Danger zone</h3>
+        <div class="inline-help">Archive keeps data. Purge deletes local data files.</div>
+      </div>
+    </div>
+  </div>
+  <div class="panel-grid danger-actions">
+    <div class="mini-panel {{ archive_panel_class }}">
+      <h3>Archive client</h3>
+      <p class="muted">Marca al cliente como archivado y conserva la informacion local.</p>
+      <form class="panel-form" method="post" action="/clients/{{ client_id }}/remove">
+        <input type="hidden" name="mode" value="archive">
+        <label>
+          <input type="checkbox" name="archive_matters" value="1">
+          Archivar matters vinculados
+        </label>
+        <div></div>
+        <button class="btn btn-ghost" type="submit">Archive client</button>
+      </form>
+    </div>
+    <div class="mini-panel">
+      <h3>Purge client</h3>
+      <p class="muted">Purge deletes local files only. Use with care.</p>
+      <form class="panel-form" method="post" action="/clients/{{ client_id }}/remove">
+        <input type="hidden" name="mode" value="purge">
+        <label for="confirm_text">Confirmacion (escribe DELETE {{ client_id }})</label>
+        <input class="field-inline" id="confirm_text" name="confirm_text" type="text" placeholder="DELETE {{ client_id }}" data-confirm-exact="DELETE {{ client_id }}" required>
+        <div></div>
+        <button class="btn btn-danger" type="submit" data-requires-confirm data-confirm="This permanently deletes local data for this client. Type DELETE {{ client_id }} to confirm.">Purge client</button>
+      </form>
+    </div>
+  </div>
+</section>

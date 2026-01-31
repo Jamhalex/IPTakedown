@@ -1,0 +1,37 @@
+<div class="send-header">
+  <div class="send-destination">{{ destination_label }}</div>
+  <div class="send-meta">
+    <div>Send ID: {{ send_id }}</div>
+    <div>Packet fingerprint (for audit): {{ payload_fingerprint }}</div>
+  </div>
+</div>
+
+<div class="panel-subsection">
+  <h4>What you do now</h4>
+  {{ checklist_html }}
+</div>
+
+<div class="panel-subsection">
+  <h4>Open the outbox folder</h4>
+  {{ outbox_tools_html }}
+</div>
+
+<div class="panel-subsection">
+  <h4>Prepared text</h4>
+  {{ prepared_blocks_html }}
+</div>
+
+<div class="panel-subsection">
+  <h4>Prepare Takedown Notice</h4>
+  <p class="muted">This prepares the notice for manual submission and review.</p>
+  {{ press_button_html }}
+</div>
+
+<div class="panel-subsection">
+  <h4>Confirm Send</h4>
+  <div class="banner warn">FINAL CONFIRMATION REQUIRED</div>
+  {{ confirm_form_html }}
+</div>
+
+{{ final_panel_html }}
+{{ sent_confirmation_html }}

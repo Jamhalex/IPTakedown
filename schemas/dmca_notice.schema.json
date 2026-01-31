@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DMCA Notice",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "notice_id": {"type": "string"},
+    "claim_type": {"type": "string"},
+    "copyrighted_works": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 1
+    },
+    "infringing_locations": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 1
+    },
+    "evidence_package": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "state": {"type": "string"},
+        "lock_hash": {"type": "string"}
+      },
+      "required": ["state", "lock_hash"]
+    },
+    "provider_routing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "resolution_status": {"type": "string"},
+        "adapter_id": {"type": "string"}
+      },
+      "required": ["resolution_status", "adapter_id"]
+    },
+    "statements": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "good_faith_belief": {"type": "boolean"},
+        "accuracy_and_authority_under_penalty_of_perjury": {"type": "boolean"}
+      },
+      "required": [
+        "good_faith_belief",
+        "accuracy_and_authority_under_penalty_of_perjury"
+      ]
+    },
+    "state": {"type": "string"}
+  },
+  "required": [
+    "notice_id",
+    "claim_type",
+    "copyrighted_works",
+    "infringing_locations",
+    "evidence_package",
+    "provider_routing",
+    "statements",
+    "state"
+  ]
+}

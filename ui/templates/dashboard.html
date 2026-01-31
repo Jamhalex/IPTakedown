@@ -1,0 +1,34 @@
+<section class="panel hero">
+  <div class="hero-content">
+    <h1>Sistema de Decisiones Legales DMCA</h1>
+    <p>Decisiones explicables. Evidencia inmutable. Sin envios automaticos.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ primary_cta_href }}">{{ primary_cta_label }}</a>
+    </div>
+  </div>
+  <div class="hero-aside">
+    <div class="hero-chip">Audit-first</div>
+    <div class="hero-chip">Sin envios automaticos</div>
+    <div class="hero-chip">Evidencia bloqueada</div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <div>
+      <h3>Resumen operativo</h3>
+      <p class="muted">Prioridades y carga legal de hoy.</p>
+    </div>
+  </div>
+  <div class="stat-grid">
+    {{ dashboard_cards_html }}
+  </div>
+</section>
+
+<section class="panel">
+  <div class="section-header">
+    <h3>Clientes recientes</h3>
+    <a class="btn btn-ghost" href="/clients">Ver todos los clientes</a>
+  </div>
+  {{ recent_clients_table_html }}
+</section>

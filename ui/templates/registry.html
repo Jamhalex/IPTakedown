@@ -1,0 +1,106 @@
+<section class="panel">
+  {{ flash_html }}
+  <h2>Client &amp; Rights Registry</h2>
+  <p class="muted">Add or update clients, protected works, and authorization letters used in takedown matters.</p>
+</section>
+
+<section class="panel">
+  <h3>Add Client</h3>
+  <form class="panel-form" method="post" action="/registry/add-client">
+    <label>Client ID
+      <input name="client_id" placeholder="client-123">
+    </label>
+    <label>Client Name
+      <input name="name" placeholder="Studio Example LLC">
+    </label>
+    <label>Contact Email
+      <input name="email" placeholder="legal@example.com">
+    </label>
+    <label>Status
+      <input name="status" placeholder="active">
+    </label>
+    <button class="btn btn-primary" type="submit">Save Client</button>
+  </form>
+  <h4>Clients</h4>
+  {{ clients_html }}
+</section>
+
+<section class="panel">
+  <h3>Add Work</h3>
+  <form class="panel-form" method="post" action="/registry/add-work">
+    <label>Work ID
+      <input name="work_id" placeholder="work-456">
+    </label>
+    <label>Client ID
+      <input name="client_id" placeholder="client-123">
+    </label>
+    <label>Title
+      <input name="title" placeholder="Album or Film Title">
+    </label>
+    <label>Type
+      <input name="type" placeholder="creative_work">
+    </label>
+    <label>Identifiers (comma separated)
+      <input name="identifiers" placeholder="ISRC-123, UPC-456">
+    </label>
+    <button class="btn btn-primary" type="submit">Save Work</button>
+  </form>
+  <h4>Works</h4>
+  {{ works_html }}
+</section>
+
+<section class="panel">
+  <h3>Add Matter</h3>
+  <form class="panel-form" method="post" action="/registry/add-matter">
+    <label>Matter ID
+      <input name="matter_id" placeholder="matter-789">
+    </label>
+    <label>Client ID
+      <input name="client_id" placeholder="client-123">
+    </label>
+    <label>Description
+      <input name="description" placeholder="DMCA enforcement matter">
+    </label>
+    <label>Opened At (ISO date)
+      <input name="opened_at" placeholder="2026-01-20T12:00:00Z">
+    </label>
+    <label>Status
+      <input name="status" placeholder="active">
+    </label>
+    <button class="btn btn-primary" type="submit">Save Matter</button>
+  </form>
+  <h4>Matters</h4>
+  {{ matters_html }}
+</section>
+
+<section class="panel">
+  <h3>Add Authority Letter</h3>
+  <form class="panel-form" method="post" action="/registry/add-authority">
+    <label>Authority ID
+      <input name="authority_id" placeholder="authority-321">
+    </label>
+    <label>Client ID
+      <input name="client_id" placeholder="client-123">
+    </label>
+    <label>Signed At (ISO date)
+      <input name="signed_at" placeholder="2026-01-20T12:00:00Z">
+    </label>
+    <label>Document Reference
+      <input name="document_ref" placeholder="DocuSign link or file name">
+    </label>
+    <label>Action types (comma separated)
+      <input name="action_types" placeholder="takedown">
+    </label>
+    <div class="hint">Authorization to act on the client's behalf.</div>
+    <label>
+      <input type="checkbox" name="all_works">
+      Applies to all works for this client
+    </label>
+    <label>Work IDs (comma separated)
+      <input name="work_ids" placeholder="work-456, work-789">
+    </label>
+    <button class="btn btn-primary" type="submit">Save Authority</button>
+  </form>
+  <h4>Authority Letters</h4>
+  {{ authorities_html }}
+</section>
